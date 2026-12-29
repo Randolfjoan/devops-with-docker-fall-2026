@@ -1,0 +1,5 @@
+https://dod-backend-example-577864534372.us-central1.run.app/ping
+
+I deployed the Go backend application from exercise 1.13 to Google Cloud Run.
+I built the Docker image locally, pushed it to the Artifact Registry repository in the project and deployed it as a Cloud Run service with public access on port 8080.
+The application is running in the cloud and this URL responds with pong, which proves the container works in the cloud provider.
